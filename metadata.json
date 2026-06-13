@@ -1,0 +1,6 @@
+{
+  "name": "Macify OS",
+  "description": "Transform Windows Into a Beautiful Workspace with macOS elegance and custom tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

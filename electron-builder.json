@@ -1,0 +1,42 @@
+{
+  "appId": "com.macify.os",
+  "productName": "Macify OS",
+  "copyright": "Copyright © 2026 Macify Technologies",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "dist/**/*",
+    "electron-main.cjs",
+    "preload.js",
+    "assets/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "icon.ico",
+    "publisherName": "Macify Technologies"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Macify OS",
+    "uninstallDisplayName": "Uninstall Macify OS"
+  },
+  "publish": {
+    "provider": "github",
+    "owner": "macify",
+    "repo": "macify-os"
+  }
+}
